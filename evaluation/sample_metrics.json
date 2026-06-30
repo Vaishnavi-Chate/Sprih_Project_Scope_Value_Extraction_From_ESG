@@ -1,0 +1,39 @@
+[
+  {
+    "experiment_name": "prompt_v1",
+    "sample_count": 10,
+    "metrics": {
+      "availability_f1": 0.5714,
+      "numeric_accuracy_5pct": 0.3000,
+      "unit_accuracy": 0.7667,
+      "exact_or_numeric_match": 0.2667,
+      "hallucination_rate": 0.2000,
+      "miss_rate": 0.2333
+    }
+  },
+  {
+    "experiment_name": "prompt_v2",
+    "sample_count": 10,
+    "metrics": {
+      "availability_f1": 0.7059,
+      "numeric_accuracy_5pct": 0.4667,
+      "unit_accuracy": 0.8333,
+      "exact_or_numeric_match": 0.4000,
+      "hallucination_rate": 0.1333,
+      "miss_rate": 0.1667
+    }
+  },
+  {
+    "experiment_name": "prompt_v3",
+    "sample_count": 10,
+    "metrics": {
+      "availability_f1": 0.8235,
+      "numeric_accuracy_5pct": 0.6333,
+      "unit_accuracy": 0.9000,
+      "exact_or_numeric_match": 0.5667,
+      "hallucination_rate": 0.0667,
+      "miss_rate": 0.1000
+    }
+  }
+]
+

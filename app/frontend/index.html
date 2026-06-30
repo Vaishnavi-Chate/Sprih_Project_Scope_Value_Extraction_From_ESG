@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emission Data Extraction</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="toolbar">
+        <div>
+          <h1>Emission Data Extraction</h1>
+          <p class="subtitle">Scope totals from ESG report PDFs</p>
+        </div>
+        <div class="actions">
+          <label for="experimentSelect" class="sr-only">Experiment</label>
+          <select id="experimentSelect" title="Experiment"></select>
+          <button id="refreshButton" type="button" title="Refresh table">Refresh</button>
+          <button id="addRowButton" type="button" class="primary" title="Upload PDF">+ Add Row</button>
+          <input id="fileInput" type="file" accept="application/pdf,.pdf" hidden />
+        </div>
+      </section>
+
+      <section class="table-wrap" aria-label="Extraction table">
+        <table>
+          <thead>
+            <tr>
+              <th>PDF Name</th>
+              <th>Scope 1</th>
+              <th>Scope 2</th>
+              <th>Scope 3</th>
+              <th>Status</th>
+              <th>Trace</th>
+            </tr>
+          </thead>
+          <tbody id="documentsBody">
+            <tr>
+              <td colspan="6" class="empty">Loading...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="metrics">
+        <div class="metrics-header">
+          <h2>Evaluation</h2>
+          <div class="evaluation-actions">
+            <button id="runAllEvaluationButton" type="button" title="Evaluate all experiments">Run All</button>
+            <button id="runEvaluationButton" type="button" title="Run selected evaluation">Run Selected</button>
+          </div>
+        </div>
+        <div id="metricsGrid" class="metrics-grid"></div>
+        <div class="trend-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Run</th>
+                <th>Experiment</th>
+                <th>Availability F1</th>
+                <th>Numeric Accuracy</th>
+                <th>Hallucination Rate</th>
+              </tr>
+            </thead>
+            <tbody id="trendBody">
+              <tr>
+                <td colspan="5" class="empty">No evaluation runs yet.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>

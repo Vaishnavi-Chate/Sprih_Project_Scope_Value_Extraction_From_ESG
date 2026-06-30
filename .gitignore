@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+storage/raw/
+model_cache/
+evaluation/generated_trend_report.md
+*.log

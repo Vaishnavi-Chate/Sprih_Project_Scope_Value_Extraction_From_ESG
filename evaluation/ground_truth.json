@@ -1,0 +1,92 @@
+[
+  {
+    "filename": "2024-2025.pdf",
+    "source_note": "Explicit 'Environmental Sustainability Performance - Emirates' CO2e table for 2024-25. The PDF also has a separate dnata table; no combined Emirates Group Scope 1/2/3 total is explicitly reported, so this label uses the Emirates section only.",
+    "scopes": {
+      "scope_1": { "value": "35,111,952", "unit": "tonnes CO2e" },
+      "scope_2": { "value": "188,955", "unit": "tonnes CO2e" },
+      "scope_3": { "value": "7,391,574", "unit": "tonnes CO2e" }
+    }
+  },
+  {
+    "filename": "2024-Hertz-Sustainability-and-Impact-Report.pdf",
+    "source_note": "Explicit 2024 'GHG Emissions by Scope' graphic. Scope 2 uses the explicitly labeled market-based 2024 value.",
+    "scopes": {
+      "scope_1": { "value": "3,527,153", "unit": "MT CO2e" },
+      "scope_2": { "value": "151,926", "unit": "MT CO2e" },
+      "scope_3": { "value": "22,529,796", "unit": "MT CO2e" }
+    }
+  },
+  {
+    "filename": "IAI_Sustainability_Report_A4_English_2024_M.pdf",
+    "source_note": "Explicit 2024 environmental table rows: 'Total scope 1: direct emissions', 'Total scope 2: indirect emissions', and 'Total scope 3: employees travel'. Current-year values appear in the first numeric column.",
+    "scopes": {
+      "scope_1": { "value": "18,469", "unit": "CO2e, metric tons" },
+      "scope_2": { "value": "93,933", "unit": "CO2e, metric tons" },
+      "scope_3": { "value": "15,714", "unit": "CO2e, metric tons" }
+    }
+  },
+  {
+    "filename": "aYw4vN0YXLCxVrIT_2025ForwardAirSustainabilityReport.pdf",
+    "source_note": "Explicit 'S1-S3 Emissions by Scope' graphic with Scope 1, Scope 2, and Scope 3 values labeled in MTCO2e.",
+    "scopes": {
+      "scope_1": { "value": "67,762", "unit": "MTCO2e" },
+      "scope_2": { "value": "24,192", "unit": "MTCO2e" },
+      "scope_3": { "value": "1,392,137", "unit": "MTCO2e" }
+    }
+  },
+  {
+    "filename": "en_sustainability2025.pdf",
+    "source_note": "Explicit Hitachi Group fiscal 2024 table 'Detailed data on GHG emissions throughout the Hitachi value chain' with Scope 1, Scope 2, and Scope 3 Total rows.",
+    "scopes": {
+      "scope_1": { "value": "0.39", "unit": "Mt-CO2e" },
+      "scope_2": { "value": "0.21", "unit": "Mt-CO2e" },
+      "scope_3": { "value": "205.82", "unit": "Mt-CO2e" }
+    }
+  },
+  {
+    "filename": "ALVEST-Annual-ESG-Report_compressed.pdf",
+    "source_note": "Explicit '2024 Scope 3 Emissions by Division' table gives Total Scope 3. Individual Scope 1 and Scope 2 totals are discussed but not explicitly quantified as totals.",
+    "scopes": {
+      "scope_1": { "value": null, "unit": null },
+      "scope_2": { "value": null, "unit": null },
+      "scope_3": { "value": "2,062,016", "unit": "tCO2e" }
+    }
+  },
+  {
+    "filename": "Greenbrier_ESG23.pdf",
+    "source_note": "Explicit chart shows 2023 Scope 2 value and aggregate Total Scope 1+2. Scope 1 would require subtraction from the stacked total, so it is not labeled. Scope 3 is not explicitly reported.",
+    "scopes": {
+      "scope_1": { "value": null, "unit": null },
+      "scope_2": { "value": "59,176", "unit": "metric tons CO2e" },
+      "scope_3": { "value": null, "unit": null }
+    }
+  },
+  {
+    "filename": "2024-Sustainability-Performance-Report.pdf",
+    "source_note": "Explicit 2025 performance index rows: Scope 1 Gross Direct GHG Emissions, Scope 2 Gross Market-Based Indirect GHG Emissions, and Scope 3 Total.",
+    "scopes": {
+      "scope_1": { "value": "330,897", "unit": "MT CO2e" },
+      "scope_2": { "value": "323,438", "unit": "MT CO2e" },
+      "scope_3": { "value": "29,806,002", "unit": "MT CO2e" }
+    }
+  },
+  {
+    "filename": "2024-sustainable-development-report.pdf",
+    "source_note": "Explicit GRI emissions tables: Scope 1 GHG Emissions, Scope 2 GHG Emissions (market-based), and Scope 3 GHG Emissions total for 2024.",
+    "scopes": {
+      "scope_1": { "value": "16,470,000", "unit": "Metric Tons CO2e" },
+      "scope_2": { "value": "20,943,000", "unit": "Metric Tons CO2e" },
+      "scope_3": { "value": "24,366,533", "unit": "Metric Tons CO2e" }
+    }
+  },
+  {
+    "filename": "698417_TSMC.pdf",
+    "source_note": "Charts explicitly show Scope 1/2 component values and Scope 3 category values, but no clearly labeled total Scope 1, Scope 2, or Scope 3 value is printed. Totals are not inferred by summing chart components.",
+    "scopes": {
+      "scope_1": { "value": null, "unit": null },
+      "scope_2": { "value": null, "unit": null },
+      "scope_3": { "value": null, "unit": null }
+    }
+  }
+]

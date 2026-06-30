@@ -1,0 +1,2 @@
+"""Emission extraction RAG application."""
+
